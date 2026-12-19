@@ -1,3 +1,5 @@
+"""Emit the Node cleanup program: first per id, numeric sort."""
+
 import os
 
 JS = '''let s="";
